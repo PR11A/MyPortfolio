@@ -1,0 +1,9 @@
+# Personal photo — embedded as base64 in index.html
+images/Pooja2.jpg
+
+# Internal project docs
+CLAUDE.md
+PRD.md
+
+# Claude Code config
+.claude/
