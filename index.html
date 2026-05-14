@@ -388,6 +388,7 @@ h2.section-title {
 .project-card:nth-child(6) .project-img  { background: #00130a; }
 .project-card:nth-child(7) .project-img  { background: #100013; }
 .project-card:nth-child(7) .project-img img { transform: scale(1.6); transform-origin: center center; }
+.project-card[data-id="p_ev"] .project-img img { object-position: center 40%; }
 .project-card:nth-child(8) .project-img  { background: #001514; }
 .project-img::before {
   content: ''; position: absolute; inset: 0; z-index: 1;
@@ -875,29 +876,29 @@ h2.section-title {
         </div>
 
         <!-- ── CARD 2 ── -->
+        <div class="project-card" data-id="p_ev">
+          <div class="project-img">
+            <img src="images/ev-live-activity.png" alt="Ampol EV Charging — Live Activity" />
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span class="tag">EV</span><span class="tag">Mobile</span><span class="tag">Live Activity</span><span class="tag">Real-time</span></div>
+            <div class="project-name">Ampol EV Charging : Live Activity</div>
+            <div class="project-blurb">First EV charging app in Australia to deliver real-time session updates via iOS Live Activity and push notifications.</div>
+            <div class="project-metric">First in Australia</div>
+            <button class="project-view">Read case study →</button>
+          </div>
+        </div>
+
+        <!-- ── CARD 3 ── -->
         <div class="project-card" data-id="p2">
           <div class="project-img">
             <img src="images/Ampol Energy.jpeg" alt="Ampol Energy" />
           </div>
           <div class="project-info">
             <div class="project-tags"><span class="tag">Energy</span><span class="tag">0→1</span><span class="tag">Mobile & Web</span><span class="tag">Loyalty</span></div>
-            <div class="project-name">Ampol Energy — NSW & QLD</div>
+            <div class="project-name">Ampol Energy : NSW & QLD</div>
             <div class="project-blurb">First digital platform for Ampol's residential energy entry — web, iOS & Android.</div>
             <div class="project-metric">↑ 42% MoM growth</div>
-            <button class="project-view">Read case study →</button>
-          </div>
-        </div>
-
-        <!-- ── CARD 3 ── -->
-        <div class="project-card" data-id="p3">
-          <div class="project-img">
-            <img src="images/Loyalty & Rewrds collage.png" alt="Ampol Loyalty & Rewards Platform" />
-          </div>
-          <div class="project-info">
-            <div class="project-tags"><span class="tag">Loyalty</span><span class="tag">B2C</span><span class="tag">B2B2C</span><span class="tag">Growth</span></div>
-            <div class="project-name">Ampol Loyalty & Rewards</div>
-            <div class="project-blurb">Cross-sell, partnership, and referral programs driving loyalty-led growth across B2C and B2B2C.</div>
-            <div class="project-metric">↑ 69% loyalty growth</div>
             <button class="project-view">Read case study →</button>
           </div>
         </div>
@@ -908,7 +909,7 @@ h2.section-title {
             <img src="images/Macquarie Home loan.png" alt="Macquarie Home Loans" />
           </div>
           <div class="project-info">
-            <div class="project-tags"><span class="tag">Lending</span><span class="tag">UX Research</span><span class="tag">Mobile & Web</span><span class="tag">A/B Testing</span></div>
+            <div class="project-tags"><span class="tag">Lending</span><span class="tag">UX Research</span><span class="tag">A/B Testing</span></div>
             <div class="project-name">Macquarie Home Loans</div>
             <div class="project-blurb">Redesigned digital home loan journey across web and mobile — simpler, more engaging, conversion-focused.</div>
             <div class="project-metric">↑ 85% customer satisfaction</div>
@@ -917,6 +918,20 @@ h2.section-title {
         </div>
 
         <!-- ── CARD 5 ── -->
+        <div class="project-card" data-id="p6">
+          <div class="project-img">
+            <img src="images/QPay card.jpg" alt="Qantas Pay — Travel Money Card" />
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span class="tag">Fintech</span><span class="tag">Payments</span><span class="tag">Mobile & Web</span><span class="tag">UX</span></div>
+            <div class="project-name">Qantas Pay : Travel Money</div>
+            <div class="project-blurb">Platform and UX overhaul of Qantas Pay, migrated to Mastercard — seamless travel money across web and mobile.</div>
+            <div class="project-metric">Full platform revamp delivered</div>
+            <button class="project-view">Read case study →</button>
+          </div>
+        </div>
+
+        <!-- ── CARD 6 ── -->
         <div class="project-card" data-id="p5">
           <div class="project-img">
             <img src="images/ProcessUnity1.jpg" alt="Risk Platform (SaaS) at Macquarie" />
@@ -926,20 +941,6 @@ h2.section-title {
             <div class="project-name">Risk Platform (SaaS)</div>
             <div class="project-blurb">Greenfield implementation of Macquarie's first supplier governance framework, onboarding to offboarding.</div>
             <div class="project-metric">$18M savings over 3 years</div>
-            <button class="project-view">Read case study →</button>
-          </div>
-        </div>
-
-        <!-- ── CARD 6 ── -->
-        <div class="project-card" data-id="p6">
-          <div class="project-img">
-            <img src="images/QPay card.jpg" alt="Qantas Pay — Travel Money Card" />
-          </div>
-          <div class="project-info">
-            <div class="project-tags"><span class="tag">Fintech</span><span class="tag">Payments</span><span class="tag">Mobile & Web</span><span class="tag">UX</span></div>
-            <div class="project-name">Qantas Pay — Travel Money</div>
-            <div class="project-blurb">Platform and UX overhaul of Qantas Pay, migrated to Mastercard — seamless travel money across web and mobile.</div>
-            <div class="project-metric">Full platform revamp delivered</div>
             <button class="project-view">Read case study →</button>
           </div>
         </div>
@@ -1215,7 +1216,7 @@ h2.section-title {
 // =============================================
 const PROJECTS = {
   p1: {
-    title: 'AI Contract Management Tool — RAG',
+    title: 'AI Contract Management Tool : RAG',
     subtitle: 'Internal AI Tool · Enterprise · Ampol',
     tags: ['AI / ML', 'RAG', '0→1', 'Governance'],
     overview: 'Led the end-to-end delivery of an internal AI tool (RAG based) that transformed how the business queries, extracts, and reviews contract data. This aided in making contract intelligence accessible, governed, and actionable.',
@@ -1234,8 +1235,28 @@ const PROJECTS = {
     ],
     takeaway: 'Scoping AI to the right problem, pairing it with strong governance, and designing for human oversight turned a complex contract challenge into a practical, high-trust tool the business could rely on.'
   },
+  p_ev: {
+    title: 'Ampol EV Charging : Live Activity',
+    subtitle: 'EV · iOS · Mobile · 0→1 · Ampol',
+    tags: ['EV', 'Mobile', 'Live Activity', 'Real-time'],
+    overview: 'Led the end-to-end definition and delivery of real-time charging session notifications for Ampol\'s EV charging network — making Ampol the first EV charging provider in Australia to bring iOS Live Activity and Android push notifications to the charging experience. Customers can now track their session progress, charge level, rate, and cost directly from their lock screen, without opening the app.',
+    challenge: 'EV charging sessions can run for 20–60+ minutes. Customers had no way to monitor progress without manually re-opening the app — creating anxiety and uncertainty, especially in public charging environments. No other Australian fuel or EV charging provider had solved this with native OS-level real-time updates.',
+    did: [
+      'Defined the full notification architecture across iOS (Dynamic Island compact/expanded + lock screen Live Activity) and Android (persistent live updates + lock screen push notifications).',
+      'Mapped every charging state to a notification trigger: session starting, charging in progress, 80% milestone reached, session stopping, payment successful, and six error states (payment failure, unable to start, session timeout, and more).',
+      'Authored support documentation specifying exact behaviours per device, per OS, and per notification permission state — ensuring engineering, QA, and support had a single source of truth.',
+      'Made deliberate trade-offs: on iOS, when Live Activity is enabled, push notifications are suppressed during the session and reserved only for final events — reducing noise while keeping users informed.',
+      'Defined the opt-in flow and handled edge cases where users had disabled notifications at OS level vs. app level.',
+    ],
+    impact: [
+      'Delivered a feature with no equivalent in the Australian EV charging market — a genuine product differentiator for Ampol\'s charging network.',
+      'Eliminated the need for customers to open the app during a charging session, reducing friction and increasing confidence in the product.',
+      'Established a scalable notification framework that can extend to future session types and partner integrations.',
+    ],
+    takeaway: 'In a utility category where most providers focus on basic reliability, bringing iOS Live Activity to EV charging was a deliberate bet on UX differentiation — and it paid off by creating a market-first experience that competitors still don\'t offer.',
+  },
   p2: {
-    title: 'Ampol Energy — NSW & QLD',
+    title: 'Ampol Energy : NSW & QLD',
     subtitle: 'Digital Platform · 0→1 · Ampol',
     tags: ['Energy', '0→1', 'Mobile & Web', 'Loyalty'],
     overview: 'Led the end-to-end launch of Ampol Energy\'s digital platforms (web + iOS/Android), Ampol\'s first step into residential energy, aiming to make onboarding, billing, and loyalty simple and seamless.',
@@ -1252,26 +1273,6 @@ const PROJECTS = {
       'Established a scalable foundation for future product enhancements.',
     ],
     takeaway: 'Prioritization, rapid iteration, and user-centered design drove adoption and positioned Ampol Energy as a competitive player in the residential energy market.'
-  },
-  p3: {
-    title: 'Ampol Loyalty & Rewards Platform',
-    subtitle: 'Loyalty & Engagement · B2C / B2B2C · Ampol',
-    tags: ['Loyalty', 'B2C', 'B2B2C', 'Growth'],
-    overview: 'Led the end-to-end design and delivery of Ampol\'s loyalty and rewards platform, driving acquisition, retention, and engagement across B2C and B2B2C segments.',
-    challenge: 'How to turn loyalty into a tangible growth lever for both broad and targeted customer segments, while balancing partner requirements, user experience, and technical constraints.',
-    did: [
-      'Launched cross-sell initiatives, e.g., "sign up for energy, earn free fuel," with a real-time in-app savings tracker.',
-      'Delivered a token-based B2B2C program with Volkswagen, giving EV drivers discounted charging at Ampol stations.',
-      'Designed referral, introductory, and partner-based programs to maximize engagement.',
-      'Made trade-offs between feature complexity and launch speed to ensure timely rollout across web and mobile.',
-      'Iterated post-launch using engagement and conversion data to optimize rewards structures.',
-    ],
-    impact: [
-      'Platform drove 69% growth through loyalty-led acquisition and retention.',
-      'Created a scalable foundation for ongoing cross-sell and partnership initiatives.',
-      'Turned loyalty from a "nice-to-have" into a measurable business growth lever.',
-    ],
-    takeaway: 'Strategic partnerships, real-time tracking, and user-centric design turned Ampol\'s loyalty program into a high-impact growth engine.'
   },
   p4: {
     title: 'Macquarie Home Loans',
@@ -1312,7 +1313,7 @@ const PROJECTS = {
     takeaway: 'Strategic platform integration, careful trade-offs, and end-to-end ownership turned a first-of-its-kind implementation into a high-impact, cost-saving governance solution.'
   },
   p6: {
-    title: 'Qantas Pay — Travel Money Card',
+    title: 'Qantas Pay : Travel Money Card',
     subtitle: 'Payments · UX Overhaul · Qantas Money',
     tags: ['Fintech', 'Payments', 'Mobile & Web', 'UX'],
     overview: 'Led the end-to-end tech and UX overhaul of Qantas Pay, migrating the product to a new Mastercard platform and delivering a seamless travel money experience across web and mobile (iOS/Android).',
